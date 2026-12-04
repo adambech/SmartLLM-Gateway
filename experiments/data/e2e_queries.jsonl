@@ -1,0 +1,20 @@
+{"id": "e2e-001", "query": "What is the capital of France?", "category": "general"}
+{"id": "e2e-002", "query": "Who painted the Mona Lisa?", "category": "general"}
+{"id": "e2e-003", "query": "What is the boiling point of water?", "category": "general"}
+{"id": "e2e-004", "query": "What is the currency of Japan?", "category": "general"}
+{"id": "e2e-005", "query": "Name three primary colors.", "category": "general"}
+{"id": "e2e-006", "query": "Write a Python function to reverse a string.", "category": "coding"}
+{"id": "e2e-007", "query": "Implement a binary search algorithm in Java.", "category": "coding"}
+{"id": "e2e-008", "query": "Create a SQL query to find duplicate email addresses.", "category": "coding"}
+{"id": "e2e-009", "query": "Build a REST API with FastAPI.", "category": "coding"}
+{"id": "e2e-010", "query": "Write a Rust program that parses JSON.", "category": "coding"}
+{"id": "e2e-011", "query": "Calculate 15 multiplied by 23.", "category": "math"}
+{"id": "e2e-012", "query": "Solve the equation 2x + 5 = 17.", "category": "math"}
+{"id": "e2e-013", "query": "Compute the derivative of x squared.", "category": "math"}
+{"id": "e2e-014", "query": "Find the integral of sin x.", "category": "math"}
+{"id": "e2e-015", "query": "Calculate the probability of rolling two sixes.", "category": "math"}
+{"id": "e2e-016", "query": "Compare PostgreSQL and MySQL for analytics.", "category": "reasoning"}
+{"id": "e2e-017", "query": "Analyze the tradeoffs between monoliths and microservices.", "category": "reasoning"}
+{"id": "e2e-018", "query": "Why does inflation affect interest rates?", "category": "reasoning"}
+{"id": "e2e-019", "query": "Evaluate whether remote work improves productivity.", "category": "reasoning"}
+{"id": "e2e-020", "query": "Design a strategy for handling retries in an API.", "category": "reasoning"}

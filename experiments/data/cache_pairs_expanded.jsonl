@@ -1,0 +1,118 @@
+{"id": "cq-001", "query_a": "What is machine learning?", "query_b": "Can you explain what machine learning is?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-002", "query_a": "How does HTTP work?", "query_b": "Explain how the HTTP protocol works.", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-003", "query_a": "What is the purpose of Docker?", "query_b": "What is Docker used for?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-004", "query_a": "How do I install Python on Linux?", "query_b": "What are the steps to install Python on Linux?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-005", "query_a": "What is semantic caching?", "query_b": "Can you explain the concept of semantic caching?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-006", "query_a": "What causes inflation?", "query_b": "Why does inflation happen?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-007", "query_a": "How do I reset my password?", "query_b": "What is the process for resetting my password?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-008", "query_a": "What are the benefits of exercise?", "query_b": "Why is exercise good for you?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-009", "query_a": "Who wrote The Great Gatsby?", "query_b": "Who is the author of The Great Gatsby?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-010", "query_a": "What is the capital of France?", "query_b": "Which city is the capital of France?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-011", "query_a": "How can I improve my writing skills?", "query_b": "What are some ways to improve my writing skills?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-012", "query_a": "What is the difference between TCP and UDP?", "query_b": "How do TCP and UDP differ?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-013", "query_a": "How do I convert a list to a tuple in Python?", "query_b": "What is the Python way to turn a list into a tuple?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-014", "query_a": "What does the word ephemeral mean?", "query_b": "What is the meaning of ephemeral?", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-015", "query_a": "How does photosynthesis work?", "query_b": "Explain the process of photosynthesis.", "equivalent": true, "category": "paraphrase"}
+{"id": "cq-016", "query_a": "How do I cancel my subscription?", "query_b": "I want to stop my subscription.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-017", "query_a": "How do I renew my subscription?", "query_b": "I want to extend my subscription.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-018", "query_a": "How do I delete my account?", "query_b": "Please remove my account.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-019", "query_a": "How do I upgrade my plan?", "query_b": "I want to move to a higher-tier plan.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-020", "query_a": "How do I enable two-factor authentication?", "query_b": "I want to turn on two-factor authentication.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-021", "query_a": "How do I disable notifications?", "query_b": "I want to turn off notifications.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-022", "query_a": "How do I change my email address?", "query_b": "I need to update the email on my account.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-023", "query_a": "How do I contact customer support?", "query_b": "What is the best way to reach customer support?", "equivalent": true, "category": "same_intent"}
+{"id": "cq-024", "query_a": "How do I track my order?", "query_b": "Where can I see the status of my order?", "equivalent": true, "category": "same_intent"}
+{"id": "cq-025", "query_a": "How do I request a refund?", "query_b": "I want my money back for this purchase.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-026", "query_a": "How do I add a new user to my team?", "query_b": "I need to invite another person to my team.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-027", "query_a": "How do I export my data?", "query_b": "I want to download a copy of my data.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-028", "query_a": "What is the best way to learn Python?", "query_b": "How should a beginner start learning Python?", "equivalent": true, "category": "same_intent"}
+{"id": "cq-029", "query_a": "Where can I find the API documentation?", "query_b": "Can you point me to the API docs?", "equivalent": true, "category": "same_intent"}
+{"id": "cq-030", "query_a": "How do I schedule a meeting with the team?", "query_b": "What is the process for booking a team meeting?", "equivalent": true, "category": "same_intent"}
+{"id": "cq-031", "query_a": "What is 10 multiplied by 10?", "query_b": "Calculate 10 times 10.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-032", "query_a": "What is the temperature at 20 degrees?", "query_b": "Tell me the temperature at 20 degrees.", "equivalent": true, "category": "same_intent"}
+{"id": "cq-033", "query_a": "Is Python a compiled language?", "query_b": "Is Python not a compiled language?", "equivalent": false, "category": "negation"}
+{"id": "cq-034", "query_a": "Does the service support refunds?", "query_b": "Does the service not support refunds?", "equivalent": false, "category": "negation"}
+{"id": "cq-035", "query_a": "Is the product available in Europe?", "query_b": "Is the product unavailable in Europe?", "equivalent": false, "category": "negation"}
+{"id": "cq-036", "query_a": "Is cancellation allowed after the first month?", "query_b": "Is cancellation not allowed after the first month?", "equivalent": false, "category": "negation"}
+{"id": "cq-037", "query_a": "Does this plan include priority support?", "query_b": "Does this plan exclude priority support?", "equivalent": false, "category": "negation"}
+{"id": "cq-038", "query_a": "How do I cancel my subscription?", "query_b": "How do I renew my subscription?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-039", "query_a": "How do I enable my account?", "query_b": "How do I disable my account?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-040", "query_a": "How do I increase the price by 10%?", "query_b": "How do I decrease the price by 10%?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-041", "query_a": "How do I delete my account?", "query_b": "How do I restore my account?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-042", "query_a": "How do I start the backup job?", "query_b": "How do I stop the backup job?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-043", "query_a": "What is 10 multiplied by 5?", "query_b": "What is 10 multiplied by 6?", "equivalent": false, "category": "number_change"}
+{"id": "cq-044", "query_a": "Convert 100 USD to EUR.", "query_b": "Convert 1000 USD to EUR.", "equivalent": false, "category": "number_change"}
+{"id": "cq-045", "query_a": "What is the temperature at 20 degrees?", "query_b": "What is the temperature at 30 degrees?", "equivalent": false, "category": "number_change"}
+{"id": "cq-046", "query_a": "Schedule the meeting for 3 PM.", "query_b": "Schedule the meeting for 4 PM.", "equivalent": false, "category": "number_change"}
+{"id": "cq-047", "query_a": "How do I increase the limit from 50 to 100?", "query_b": "How do I increase the limit from 50 to 200?", "equivalent": false, "category": "number_change"}
+{"id": "cq-048", "query_a": "What is the price of an iPhone 16?", "query_b": "What is the price of a Samsung S25?", "equivalent": false, "category": "entity_change"}
+{"id": "cq-049", "query_a": "Who is the president of Algeria?", "query_b": "Who is the president of France?", "equivalent": false, "category": "entity_change"}
+{"id": "cq-050", "query_a": "How do I get from Paris to London?", "query_b": "How do I get from Paris to Berlin?", "equivalent": false, "category": "entity_change"}
+{"id": "cq-051", "query_a": "What is the population of Tokyo?", "query_b": "What is the population of Osaka?", "equivalent": false, "category": "entity_change"}
+{"id": "cq-052", "query_a": "Compare PostgreSQL and MySQL.", "query_b": "Compare PostgreSQL and SQLite.", "equivalent": false, "category": "entity_change"}
+{"id": "cq-053", "query_a": "What is machine learning?", "query_b": "What is deep learning?", "equivalent": false, "category": "related_not_equivalent"}
+{"id": "cq-054", "query_a": "What is the capital of Algeria?", "query_b": "What is the population of Algeria?", "equivalent": false, "category": "related_not_equivalent"}
+{"id": "cq-055", "query_a": "How do I reset my password?", "query_b": "How do I change my username?", "equivalent": false, "category": "related_not_equivalent"}
+{"id": "cq-056", "query_a": "What is a database index?", "query_b": "What is a database transaction?", "equivalent": false, "category": "related_not_equivalent"}
+{"id": "cq-057", "query_a": "How does TCP work?", "query_b": "How does UDP work?", "equivalent": false, "category": "related_not_equivalent"}
+{"id": "cq-058", "query_a": "What is the capital of France?", "query_b": "How do I bake sourdough bread?", "equivalent": false, "category": "unrelated"}
+{"id": "cq-059", "query_a": "Explain photosynthesis.", "query_b": "What is the price of Bitcoin?", "equivalent": false, "category": "unrelated"}
+{"id": "cq-060", "query_a": "How do I install Docker?", "query_b": "Who won the 2018 World Cup?", "equivalent": false, "category": "unrelated"}
+{"id": "cq-061", "query_a": "What is semantic caching?", "query_b": "How do I train for a marathon?", "equivalent": false, "category": "unrelated"}
+{"id": "cq-062", "query_a": "Write a Python function to sort a list.", "query_b": "What is the best recipe for chili?", "equivalent": false, "category": "unrelated"}
+{"id": "cq-063", "query_a": "Is the API available on the free tier?", "query_b": "Is the API not available on the free tier?", "equivalent": false, "category": "negation"}
+{"id": "cq-064", "query_a": "Does the tool support Windows?", "query_b": "Does the tool not support Windows?", "equivalent": false, "category": "negation"}
+{"id": "cq-065", "query_a": "Is the service available during maintenance?", "query_b": "Is the service unavailable during maintenance?", "equivalent": false, "category": "negation"}
+{"id": "cq-066", "query_a": "Should users have access to the archive?", "query_b": "Should users have no access to the archive?", "equivalent": false, "category": "negation"}
+{"id": "cq-067", "query_a": "Can I cancel at any time?", "query_b": "Can I not cancel at any time?", "equivalent": false, "category": "negation"}
+{"id": "cq-068", "query_a": "I don't know how to reset my password.", "query_b": "How do I reset my password?", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-069", "query_a": "I'm not sure how to cancel my subscription.", "query_b": "How do I cancel my subscription?", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-070", "query_a": "I can't find the API documentation.", "query_b": "Where can I find the API documentation?", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-071", "query_a": "No problem, please explain semantic caching.", "query_b": "Please explain semantic caching.", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-072", "query_a": "I have no idea how to enable notifications.", "query_b": "How do I enable notifications?", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-073", "query_a": "How do I open the account?", "query_b": "How do I close the account?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-074", "query_a": "How do I grant access to the repository?", "query_b": "How do I revoke access to the repository?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-075", "query_a": "How do I import my contacts?", "query_b": "How do I export my contacts?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-076", "query_a": "How do I accept the invitation?", "query_b": "How do I reject the invitation?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-077", "query_a": "How do I upgrade my subscription?", "query_b": "How do I downgrade my subscription?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-078", "query_a": "How do I reset my password?", "query_b": "How do I change my password?", "equivalent": false, "category": "same_entity_different_action"}
+{"id": "cq-079", "query_a": "How do I export my data?", "query_b": "How do I delete my data?", "equivalent": false, "category": "same_entity_different_action"}
+{"id": "cq-080", "query_a": "How do I add a new user to my team?", "query_b": "How do I remove a user from my team?", "equivalent": false, "category": "same_entity_different_action"}
+{"id": "cq-081", "query_a": "How do I check the status of my order?", "query_b": "How do I cancel my order?", "equivalent": false, "category": "same_entity_different_action"}
+{"id": "cq-082", "query_a": "How do I request a refund?", "query_b": "How do I check my refund status?", "equivalent": false, "category": "same_entity_different_action"}
+{"id": "cq-083", "query_a": "When was Python created?", "query_b": "Who created Python?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-084", "query_a": "When was Python created?", "query_b": "Where was Python created?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-085", "query_a": "What is the price of Bitcoin?", "query_b": "What is Bitcoin's market capitalization?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-086", "query_a": "What is Algeria's capital?", "query_b": "What is the population of Algeria?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-087", "query_a": "Who founded Python?", "query_b": "When was Python released?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-088", "query_a": "Where is the Eiffel Tower located?", "query_b": "When was the Eiffel Tower built?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-089", "query_a": "Who created Python?", "query_b": "What year was Python created?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-090", "query_a": "What is Bitcoin worth?", "query_b": "Who created Bitcoin?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-091", "query_a": "What is the price of Apple stock?", "query_b": "What is Apple's market capitalization?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-092", "query_a": "What is the population of Paris?", "query_b": "Where is Paris located?", "equivalent": false, "category": "same_entity_different_intent"}
+{"id": "cq-093", "query_a": "When is the meeting? Python was created recently.", "query_b": "When was Python created?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-094", "query_a": "Who is the manager; the company was founded recently.", "query_b": "Who founded the company?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-095", "query_a": "Where is the office! The company was founded recently.", "query_b": "Where was the company founded?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-096", "query_a": "What is the meeting, the ticket cost is irrelevant.", "query_b": "What is the price of the ticket?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-097", "query_a": "When was Python created? The meeting starts at noon.", "query_b": "When is the meeting?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-098", "query_a": "Who created Python; the manager is Alice.", "query_b": "Who is the manager?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-099", "query_a": "Where was the company founded? The office is in Paris.", "query_b": "Where is the office located?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-100", "query_a": "What is the price of Bitcoin? The population of Tokyo is large.", "query_b": "What is the population of Tokyo?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-101", "query_a": "When was Python created? Who created Python?", "query_b": "When was Python created?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-102", "query_a": "Who is the manager, and when was the company founded?", "query_b": "Who founded the company?", "equivalent": false, "category": "cross_clause_contamination"}
+{"id": "cq-103", "query_a": "Who founded Python?", "query_b": "Who created Python?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-104", "query_a": "What is Algeria's capital?", "query_b": "Which city is the capital of Algeria?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-105", "query_a": "What is Tokyo's population?", "query_b": "How many people live in Tokyo?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-106", "query_a": "What is Bitcoin worth?", "query_b": "What is the current price of Bitcoin?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-107", "query_a": "When was Python released?", "query_b": "When did Python come out?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-108", "query_a": "Where is Python from?", "query_b": "Where was Python created?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-109", "query_a": "What is the cost of Bitcoin?", "query_b": "How much does Bitcoin cost?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-110", "query_a": "What's the price of Bitcoin?", "query_b": "What does Bitcoin cost?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-111", "query_a": "Who is the creator of Python?", "query_b": "Who invented Python?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-112", "query_a": "What is the market capitalization of Apple?", "query_b": "What is Apple's market cap?", "equivalent": true, "category": "equivalent_paraphrase"}
+{"id": "cq-113", "query_a": "What is the population of Algeria in 2020?", "query_b": "What is the population of Algeria in 2021?", "equivalent": false, "category": "number_change"}
+{"id": "cq-114", "query_a": "How do I enable the feature?", "query_b": "How do I disable the feature?", "equivalent": false, "category": "action_reversal"}
+{"id": "cq-115", "query_a": "Does the export include metadata?", "query_b": "Does the export not include metadata?", "equivalent": false, "category": "negation"}
+{"id": "cq-116", "query_a": "What is the population of Paris?", "query_b": "What is the population of Rome?", "equivalent": false, "category": "entity_change"}
+{"id": "cq-117", "query_a": "I can't figure out how to export my data.", "query_b": "How do I export my data?", "equivalent": true, "category": "negation_harmless"}
+{"id": "cq-118", "query_a": "How do I archive the project?", "query_b": "How do I delete the project?", "equivalent": false, "category": "same_entity_different_action"}

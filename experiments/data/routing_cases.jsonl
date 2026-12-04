@@ -1,0 +1,48 @@
+{"id": "rc-001", "query": "What is the capital of France?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-002", "query": "Who wrote Pride and Prejudice?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-003", "query": "What is the boiling point of water?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-004", "query": "Name three primary colors.", "expected_route": "cheap", "category": "general"}
+{"id": "rc-005", "query": "What does the word serendipity mean?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-006", "query": "When did the Second World War end?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-007", "query": "How many continents are there?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-008", "query": "Explain how Python works.", "expected_route": "cheap", "category": "general"}
+{"id": "rc-009", "query": "Create a class schedule for next week.", "expected_route": "cheap", "category": "general"}
+{"id": "rc-010", "query": "What is the largest ocean on Earth?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-011", "query": "Write a Python function to reverse a string.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-012", "query": "Implement a binary search algorithm in Java.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-013", "query": "Create a SQL query to find duplicate emails.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-014", "query": "Refactor this JavaScript function to use async await.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-015", "query": "Build a REST API with FastAPI.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-016", "query": "Write a Rust program that parses JSON.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-017", "query": "Debug this Python script that fails on empty input.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-018", "query": "Implement a RAG pipeline with hybrid retrieval.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-019", "query": "Create a TypeScript interface for a user profile.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-020", "query": "Write code to calculate the Fibonacci sequence.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-021", "query": "Calculate 15 multiplied by 23.", "expected_route": "cheap", "category": "math"}
+{"id": "rc-022", "query": "Solve the equation 2x + 5 = 17.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-023", "query": "Compute the derivative of x squared.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-024", "query": "Find the integral of sin x.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-025", "query": "Prove that the square root of 2 is irrational.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-026", "query": "Calculate the probability of rolling two sixes.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-027", "query": "Solve this matrix equation.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-028", "query": "Compute the determinant of a 3x3 matrix.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-029", "query": "Calculate the area of a circle with radius 4.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-030", "query": "Solve for x in the equation 3x - 7 = 14.", "expected_route": "expensive", "category": "math"}
+{"id": "rc-031", "query": "Compare PostgreSQL and MySQL for analytics.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-032", "query": "Analyze the tradeoffs between monoliths and microservices.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-033", "query": "Evaluate whether remote work improves productivity.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-034", "query": "Why does inflation affect interest rates?", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-035", "query": "Justify the use of caching in distributed systems.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-036", "query": "Design a strategy for handling retries in an API.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-037", "query": "Optimize this onboarding process for a small team.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-038", "query": "Compare supervised and unsupervised learning.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-039", "query": "Evaluate the risks of using a single database.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-040", "query": "Explain the trade-offs between latency and consistency.", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-041", "query": "Fix this bug in my code.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-042", "query": "Make this function faster.", "expected_route": "expensive", "category": "coding"}
+{"id": "rc-043", "query": "What is the square root of 81?", "expected_route": "expensive", "category": "math"}
+{"id": "rc-044", "query": "How many prime numbers are below 50?", "expected_route": "expensive", "category": "math"}
+{"id": "rc-045", "query": "What are the pros and cons of remote work?", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-046", "query": "Should we use PostgreSQL or MySQL?", "expected_route": "expensive", "category": "reasoning"}
+{"id": "rc-047", "query": "Why is the sky blue?", "expected_route": "cheap", "category": "general"}
+{"id": "rc-048", "query": "Why does ice float on water?", "expected_route": "cheap", "category": "general"}
